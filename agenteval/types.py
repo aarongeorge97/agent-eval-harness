@@ -21,7 +21,7 @@ class AgentResult:
     tool_calls: tuple[ToolCall, ...] = ()
 
     @staticmethod
-    def from_dict(d: dict) -> "AgentResult":
+    def from_dict(d: dict) -> AgentResult:
         return AgentResult(d.get("text", ""), tuple(ToolCall(t["name"], t.get("input", {})) for t in d.get("tool_calls", [])))
 
 

@@ -1,6 +1,6 @@
 # agent-eval-harness
 
-[![ci](https://github.com/aarongeorge97/agent-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/aarongeorge97/agent-eval-harness/actions/workflows/ci.yml)
+[![ci](https://github.com/aarongeorge97/agent-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/aarongeorge97/agent-eval-harness/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aarongeorge97/agent-eval-harness/badge)](https://scorecard.dev/viewer/?uri=github.com/aarongeorge97/agent-eval-harness) [![codeql](https://github.com/aarongeorge97/agent-eval-harness/actions/workflows/codeql.yml/badge.svg)](https://github.com/aarongeorge97/agent-eval-harness/actions/workflows/codeql.yml)
 
 **Does your agent actually follow the rules you gave it? Deterministic scenario checks, with graders that are themselves tested.**
 

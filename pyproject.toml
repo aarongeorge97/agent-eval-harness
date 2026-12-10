@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agenteval"
-version = "0.1.0"
+version = "0.1.1"
 description = "Deterministic, scenario-based checks of whether an AI agent follows rules, with graders validated against known-good and known-bad responses."
 readme = "README.md"
 requires-python = ">=3.9"
