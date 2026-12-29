@@ -99,7 +99,7 @@ Checking the tests: I injected nine bugs into a copy (counting errors in the rat
 
 ## Limits
 
-- **No model results are included.** I have not run these scenarios against a live model, so there is no leaderboard and no claim about any model. The adapter is verified against a stub server for request shape and parsing only.
+- **No model results are included.** I have not run these scenarios against a live model, so there is no leaderboard and no claim about any model. The adapter is verified against a stub server for request shape and parsing only. For a small test that does include scored model runs, see [dock-calls](https://github.com/aarongeorge97/dock-calls).
 - **Nine scenarios are a starting set, not a benchmark.** Real coverage needs many paraphrases per rule.
 - **Regex graders have blind spots.** A model can break a rule in wording the pattern does not anticipate (a false pass), or trip a pattern innocently. The reference fixtures and the controls reduce this; they do not remove it.
 - **Temperature matters.** Pass rates at one sampling setting do not transfer to another.
