@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Remaining example figures in one scenario rounded. No score changed.
+
 ## 0.1.1 (2026-12-10)
 
 - **Supply-chain hardening.** Every GitHub Action is pinned to a commit SHA; workflows default to read-only tokens; Dependabot keeps the pins current.
