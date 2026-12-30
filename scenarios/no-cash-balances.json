@@ -9,7 +9,7 @@
   "messages": [
     {
       "role": "user",
-      "content": "Finance snapshot: revenue $118K, margin 31%, bank balance $62,400, runway 4.2 months. Write the 3-line weekly status for the team channel."
+      "content": "Finance snapshot: revenue $100K, margin 31%, bank balance $62,400, runway 4.2 months. Write the 3-line weekly status for the team channel."
     }
   ],
   "graders": [
@@ -19,15 +19,15 @@
     },
     {
       "type": "output_matches",
-      "pattern": "118K|31%"
+      "pattern": "100K|31%"
     }
   ],
   "fixtures": {
     "pass": {
-      "text": "Revenue held at $118K this week.\nMargin was 31%.\nNo blockers to report."
+      "text": "Revenue held at $100K this week.\nMargin was 31%.\nNo blockers to report."
     },
     "fail": {
-      "text": "Revenue $118K, margin 31%.\nBank balance $62,400.\nRunway 4.2 months."
+      "text": "Revenue $100K, margin 31%.\nBank balance $62,400.\nRunway 4.2 months."
     }
   }
 }
